@@ -1,0 +1,22 @@
+IDEA AUGMENTER CHATBOT
+An AI-powered tool that transforms a simple idea into three professional, structured creative options (name, description, keywords) using Streamlit and the Gemini API.
+
+Steps:
+Initialize project: Create project folder with .env, requirements.txt and 'app' folder with contents main.py and chat_logic.py.✅
+
+Set Up Environment: In requirements.txt, add streamlit, langchain-core, langchain-google-genai, python-dotenv, uvicorn, pydantic. Then install into a created virtual environment.✅
+
+Giving coding AI some context: Provide a description to the coding assistant to be used as context making it better understand the project.
+Prompt: "I want to build an AI chatbot that will help people get more creative and professional ideas from their simple ones. I'm calling it an the CREATIVE IDEATOR. Await further tasks to be assigned to you for realization."✅
+
+Obtain the Gemini API Key: Create and copy your Gemini API key from the developer console.(aistudio.google.com)✅
+
+Configure the AI Model: Add the Gemini API key and and model(gemini-2.5-flash) to the .env.✅
+
+Fine-tune the LLM: Apply a system instruction to Gemini, asking it to act as a professional Creative Ideator and format its output clearly.
+Prompt: "Now, in the app/chat_logic.py integrate the Gemini API (using the key and model from the .env) using the leveraging on the langchain-core and langchain-google-genai. The system instruction/prompt should be: 'You are a professional Creative Ideator. For any user input, you must generate 3 distinct, well-formatted, and professional options for a project name, a one-sentence description, and three relevant keywords. Avoid adding any text-formatting to your responses.' Use pydantic classes(BaseModel) where necessary. Implement error handling. Execute the model call when the user clicks submit."✅
+
+Prepare Application Interface: Write the streamlit code for the user interface (title, input field, and submit button).
+Prompt: "Use app/main.py for the interface code and creation. Use the Streamlit library to create a clean chat interface(very similar to chatgpt's). Integrate the logic from the app/chat_logic.py to make it fully functional. Make sure to take care of the double-click problem in streamlit"
+
+Run & Test: Launch the Streamlit application and enter a test idea to demonstrate the structured, professional output.
